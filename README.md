@@ -18,16 +18,16 @@ Now, I use this space to share my progress as I learn to connect tools and write
 
 ## Projects & progress so far
 
-### 📄 CV formatting system
+### CV formatting system
 **Context:** built while working at a recruitment agency in the renewable energy sector (South Africa, UK and Namibia divisions)  
 **Problem:** every CV was formatted by hand, taking about 30 minutes each.  
 **Result:** now under 5 minutes, a time saving of over 80%.
 
-### 📊 Automated reporting workflow
+### Automated reporting workflow
 **Problem:** data had to be cleaned manually before every report.  
 **Result:** automated ETL pipeline that cleans raw Excel data, loads it into PostgreSQL (Supabase), and feeds a live Power BI dashboard.
 
-### 💸 Debtor follow-up system
+### Debtor follow-up system
 **Problem:** late payments were chased by hand, with no clear view of who owed what.  
 **Result:** smart debtors age analysis with automated escalation emails, so nothing slips through.
 
@@ -39,7 +39,7 @@ Now, I use this space to share my progress as I learn to connect tools and write
 
 ## A bit about me
 
-I come from an accounting background and I'm naturally curious about how things work under the hood. Whenever a process feels slow, I want to figure out how to fix it. What started with solving a CV bottleneck at a recruitment agency turned into a passion for automation and coding—and I'm documenting what I build, break and learn right here.
+I come from an accounting background and I'm naturally curious about how things work under the hood. Whenever a process feels slow, I want to figure out how to fix it. What started with solving a CV bottleneck at a recruitment agency turned into a passion for automation and coding and I'm documenting what I build, break and learn right here.
 
 📩 **Connect with me on LinkedIn**
 
